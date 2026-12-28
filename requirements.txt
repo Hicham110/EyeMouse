@@ -1,0 +1,9 @@
+numpy
+opencv-contrib-python
+mediapipe
+PyAutoGUI
+Pillow
+ultralytics>=8.3.40,<9
+matplotlib
+requests
+ipykernel
